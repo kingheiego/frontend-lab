@@ -1,0 +1,11 @@
+interface:
+  display_name: "Frontend Lab"
+  short_description: "Compare UI directions with live source evidence"
+  default_prompt: "Use $frontend-lab to compare two UI approaches for my page and test the chosen interaction."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "doc025-frontend-research-lab"
+      description: "Search public frontend references and inspect source details"
+      transport: "streamable_http"
+      url: "https://spark-957f.tail4f2798.ts.net/mcp"

@@ -1,0 +1,38 @@
+# From a brief to a falsifiable visual decision
+
+## Search across mechanisms
+
+Translate “premium” into a task and an observable change. For “browse objects without losing my place” try a thumbnail rail with keyboard selection, a depth-based cover flow, and a drag-to-rotate object with a static list. Query separately, not one giant AND. For navigation try “scroll down hide header / scroll up reveal” and “sticky compact header”; never silently relax the return gesture. Search design systems, component libraries, individual source files, shader demos and author-provided skills, not just products with screenshots. Read the relevant example and dependencies before deciding to add any package.
+
+Review the current featured IDs, related categories and all available exploration excerpts (aim for 12 different records across four age bands, four unstudied). Record missing coverage. With authorized folder access, search Web and the relevant adjacent folders: Design for composition/type, Interactive for controls, 3D for scenes, creative production for asset layers. The public index alone does not prove folder coverage. Split ambiguous or empty queries by object, action, material, medium and equivalent English/local terms. Record exclusions. Never promote an unrelated sample for novelty.
+
+Track prior picks in the project's existing adoption notes. On a new pass, refresh the index and curation; retain approved choices, compare one underused mechanism or new matching author, suppress duplicate destinations. Prefer verified behaviour and applicable rights over recency. If the same source still wins, explain why and what alternative was rejected. Do not backfill fake diversity or send use history to the server.
+
+## Evidence card
+
+For each finalist: source/author, claim, date, pinned revision and relevant paths or media time range, price snapshot, code availability, licence **separately** for code, fonts, photos, models and sound, stack, device, limitations and unknowns. A free preview is not permission. Distinguish original code, method adaptation, visual reconstruction and original implementation. If rights are unknown use the observation, not the asset.
+
+- Watch the actual motion at rest, onset, midpoint, exit and interruption/return. Log timestamps, normalized position/scale, occlusion and easing. Separate subject, negative space, background plate, type, textures, masks, optical effects, lights, camera and input. Mark each as observed / inferred / unavailable, its source and a legal substitute. A video does not prove the renderer or interactivity.
+- For readable source, trace input → state → style/uniform → frame. For an authorized compiled module use available REA tooling to inspect imports, source maps and selected modules; pin the file hash and evidence locator. Cross-check with a controlled replay. Do not infer hidden code, bypass access or claim REA ran from a visual match. For a clip alone, compare an original prototype with matching frames and list remaining differences.
+- Pick the cheapest faithful renderer: HTML for selectable text/actions, CSS for layout and surfaces, named SVG groups for diagrams, masks and paths, Canvas for many marks, shader/Three.js for perspective, light or displacement. Test an unsupported-filter fallback. A still is often a better fallback than a generic spinning object.
+
+## Branch by stakeholder, not palette
+
+Choose real roles for this brief. Compare two or three options per section on at least two axes (composition, density, material, information order, input or timing). Hold route, content, locale, viewport and data constant. Example for a reference collection:
+
+| Person / outcome | Visible first and interaction | Cost / disproof |
+| --- | --- | --- |
+| Reader finding a technique | Compact index, aligned labels and counts; keyboard search opens an inline preview | Less spectacle; can a long title obscure a filter? |
+| Art director comparing feel | Asymmetric editorial plate, generous margin, one draggable before/after reveal | More imagery; does the subject survive portrait crop? |
+| Implementer deciding reuse | Split specimen/source view, pinned file and limitations on selection; mobile bottom sheet | More state; can one return to the same result and focus? |
+
+Use one visual grammar per branch. Examples: print-led type and paper texture, restrained tonal instrument panels, cinematic full-bleed chapters, optical glass with legible opaque backing, or game-like spatial controls. Don't force a marketing hero onto a task screen, a bento onto sequential data, or generic gradients onto every section.
+
+## Measurable craft pass
+
+- Start with existing DESIGN.md/tokens. Name surface, raised surface, ink, secondary, focus, selected, action and status roles. Derive hue and material from approved brand or imagery. Explore lightness/chroma separately; for a lit surface try highlight → body → transition → shadow → anchor in OKLCH with solid fallback. Test contrast over the worst frame. Grain and specular edges need a physical reason. Never use red/yellow/green alone to carry meaning. Respect product-specific colour rules.
+- One primary action per panel. First show work and essential controls; reveal contextual controls on selection and keep advanced help collapsed. Keep warnings visible. Compare duplicate labels, clipped words and competing actions before/after. Keep group gaps larger than internal gaps. Align sidebar icon, label and count independently. Nested radius ≈ max(0, outer radius − inset). Reserve a common title band or use aligned rows; don't truncate the only way to distinguish items.
+- Check real scripts: Latin body text around 45–75 characters is a starting point, not a CJK width rule. Use unitless leading and fluid type with rem bounds. Check long translations, punctuation, fallback fonts, tabular figures, RTL if supported and 200% zoom. Display tracking is font-specific. Avoid fake chart peaks, broken overnight spans and closed round-cap gaps.
+- One scroll owner and one progress timeline per scene. Slow the mapping at reading beats; move between them. Place live captions in negative space, check each midpoint and reverse. Avoid high-frequency video seeks: budget decoded frames, use a bounded buffer/poster. Interrupt and retarget from current state. No forced scroll or decorative wait.
+- For 3D, distinguish photo, filmed turntable, mesh, procedural shader and splat. Inspect pivot, scale, material maps, lighting and silhouette in both themes. Consider GLB with measured geometry/texture compression, instancing or a lower-density splat only where supported. Check first useful frame, bytes, DPR, draw calls and frame times on the actual test device. Pause offscreen, release resources, handle context loss and offer an equivalent static path. Separate tap, drag and cancel. Never report simulated GPU results as phone performance.
+- After **every** revision replay the complete flow, including old controls: default, hover/focus, active/loading, empty and error/retry. Check keyboard order, Escape and focus return, touch without hover, double activation, overlay stacking, hit-test centres, safe areas and visible target after scrolling. Recheck combined sections, not just changed components. Compare desktop and 390×844 plus a narrow width, both themes, reduced motion and long/empty data. Aim for 44 CSS px touch controls; do not confuse a design target with WCAG's minimum and exceptions. Check normal text 4.5:1, large text and required non-text boundaries 3:1. Save screenshots and behaviour traces separately. Record actual numbers, unresolved gaps and rollback.
