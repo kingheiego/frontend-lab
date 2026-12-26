@@ -1,9 +1,19 @@
 ---
 name: frontend-lab
-description: Design, compare or review web pages, UI components, interaction, motion and Three.js using live Frontend Research Lab references, source evidence and responsive checks. Not a generic code or marketing search.
+description: Build or review web pages, interactive HTML, small apps, artwork, galleries, widgets and UI, even from vague prompts such as "make a little tool", "整個小網頁", "用手指撥開月光" or "做個配色工具". Use live Frontend Lab references and source evidence. Include relevant motion without waiting for a request for animation.
 ---
 
 # Frontend Lab
+
+**Deliver the experience first.** For a build, open a working visual artifact (private Space, interactive canvas, app preview or runnable HTML). Show a real frame and link the artifact; do not substitute a long explanation, static mockup or code listing. Keep technical evidence in a separate note. For a review only, do not modify the product.
+
+**Two visual passes are mandatory.** First render and inspect actual desktop and narrow phone views. Exercise the core gesture, interrupt it, reverse it, test keyboard, reduced motion, both themes and a long translated label. Look at hierarchy, masking seams, occlusion, dead space, media cropping, competing controls and loading. Fix observed defects. Then reopen the same content, locale, viewport and state, inspect new frames and replay the interaction and adjoining controls. Repeat until clear or state the specific unresolved defect. A self-rating, build log or one screenshot cannot count as the second pass. If unable to render, deliver the runnable artifact marked unverified.
+
+**Reconstruction starts with REA** for every reference-led effect, including cards with repositories. Follow [the REA protocol](references/rea.md) on authorized implementation modules before deciding how to rebuild. For visual-only material label hypotheses; do not claim the original renderer. For narrative pages choreograph entry, hold and exit with reversible masks, differentiated layer speeds and purposeful depth; preserve native scrolling and keep reading surfaces stable. Ask which image tools the user already has when custom artwork is needed. Plan background, subject, optional cutout, masks and vector layers separately. Never require a particular membership, spend credits or transfer private material without permission.
+
+For a short creative request, infer an audience, a verb and one memorable physical response. Build a working first version with the most useful direction selected, and make the alternatives easy to try. Do not require the user to specify frameworks, motion or visual jargon. Continuous input must affect the output directly; test interruption, a return to rest, touch, keyboard and reduced motion. Avoid generic template decoration. Record the lookup and source IDs outside the finished UI; explicitly report offline work.
+
+For media galleries prefer shortest-column masonry in source order, natural image and video proportions, title and category only. Put descriptions and links in accessible details. Use silent in-view video previews with a pause option, poster and reduced-motion fallback. Preserve the user's work when layout changes. Use aligned rows only when the task requires comparison or the user chooses them.
 
 **Video-led tasks require implementation evidence.** Before adopting a technique, follow [the REA protocol](references/rea.md). Run `node scripts/trace.mjs file.js [rea-evidence.json]` on authorized, source-linked JavaScript. No matching implementation, REA or replay? Report the missing layer and keep the result visual-only or label an independent prototype. Never infer a shader from a movie.
 

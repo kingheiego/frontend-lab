@@ -1,6 +1,6 @@
 interface:
   display_name: "Frontend Lab"
-  short_description: "Compare UI directions with live source evidence"
+  short_description: "Build expressive, interactive UI from an everyday brief"
   default_prompt: "Use $frontend-lab to compare two UI approaches for my page and test the chosen interaction."
 dependencies:
   tools:
